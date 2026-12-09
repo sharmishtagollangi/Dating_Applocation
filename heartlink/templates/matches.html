@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Matches{% endblock %}{% block content %}
+<h2 class="mb-4">Your matches</h2>{% if not people %}<p>You don't have any matches yet. Like someone who likes you back!</p>{% endif %}
+<div class="list-group">{% for person in people %}<a class="list-group-item list-group-item-action d-flex justify-content-between align-items-center" href="{{ url_for('chat', user_id=person.id) }}"><span><strong>{{ person.name }}</strong> · {{ person.city }}</span><span class="btn btn-sm btn-outline-primary">Message</span></a>{% endfor %}</div>
+{% endblock %}
