@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block title %}Chat{% endblock %}{% block content %}
+<h2>Chat with {{ person.name }}</h2><div class="chat-box my-3">
+{% for msg in messages %}<div class="mb-3 {% if msg.sender_id == current_user.id %}text-end{% endif %}"><span class="message {% if msg.sender_id == current_user.id %}mine{% endif %}">{{ msg.body }}</span><div class="text-muted small">{{ msg.created_at.strftime("%d %b %Y, %H:%M") }}</div></div>{% endfor %}
+{% if not messages %}<p class="text-muted">Say hello and start the conversation.</p>{% endif %}</div>
+<form method="post" class="d-flex gap-2"><input class="form-control" name="body" maxlength="2000" placeholder="Write a message..." required><button class="btn btn-primary">Send</button></form>
+{% endblock %}
