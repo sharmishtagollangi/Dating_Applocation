@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block title %}Discover{% endblock %}{% block content %}
+<h2 class="mb-4">Discover people</h2>
+{% if not people %}<div class="alert alert-info">No more profiles to show yet. Check back later.</div>{% endif %}
+<div class="row g-4">{% for person in people %}
+<div class="col-md-6 col-lg-4"><div class="card profile-card h-100">
+{% if person.photo_url %}<img src="{{ person.photo_url }}" class="card-img-top profile-photo" alt="Profile photo" referrerpolicy="no-referrer">{% else %}<div class="photo-placeholder">♥</div>{% endif %}
+<div class="card-body"><h4>{{ person.name }}, {{ person.age }}</h4><div class="text-muted mb-2">{{ person.city }}</div>
+<p>{{ person.bio or "Still writing my introduction..." }}</p><p class="small"><strong>Interests:</strong> {{ person.interests or "Not added" }}</p>
+<form method="post" action="{{ url_for('like', user_id=person.id) }}"><button class="btn btn-primary w-100">♥ Like</button></form>
+</div></div></div>{% endfor %}</div>{% endblock %}
