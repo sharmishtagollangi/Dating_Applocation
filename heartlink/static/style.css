@@ -1,0 +1,14 @@
+:root { --ink:#30243a; --pink:#e94f8b; }
+body { background:#fff8fb; color:var(--ink); }
+.navbar { background:#38223f; }
+.navbar-brand { letter-spacing:.3px; }
+.hero { background:linear-gradient(135deg,#e94f8b,#8d4de0); color:white; margin-top:2rem; }
+.form-card { max-width:620px; background:white; padding:2rem; border-radius:18px; box-shadow:0 8px 28px #3b1d3212; }
+.btn-primary { background:var(--pink); border-color:var(--pink); }
+.btn-primary:hover { background:#cf3674; border-color:#cf3674; }
+.profile-card { border:0; border-radius:18px; overflow:hidden; box-shadow:0 8px 28px #3b1d3212; }
+.profile-photo { height:260px; object-fit:cover; }
+.photo-placeholder { height:260px; display:grid; place-items:center; background:linear-gradient(135deg,#f8c7dc,#d9c4f5); font-size:5rem; color:white; }
+.chat-box { background:white; border-radius:16px; padding:1.25rem; min-height:260px; max-height:55vh; overflow-y:auto; }
+.message { display:inline-block; background:#f1e8f2; border-radius:16px 16px 16px 4px; padding:.65rem .9rem; max-width:80%; overflow-wrap:anywhere; }
+.message.mine { background:#f9d6e5; border-radius:16px 16px 4px 16px; }
