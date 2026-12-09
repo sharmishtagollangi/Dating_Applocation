@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block title %}Sign up{% endblock %}{% block content %}
+<div class="form-card mx-auto"><h2>Create your profile</h2>
+<form method="post">
+<div class="mb-3"><label class="form-label">Name</label><input class="form-control" name="name" maxlength="80" required></div>
+<div class="mb-3"><label class="form-label">Email</label><input class="form-control" type="email" name="email" required></div>
+<div class="row"><div class="col mb-3"><label class="form-label">Age (18+)</label><input class="form-control" type="number" min="18" max="120" name="age" required></div><div class="col mb-3"><label class="form-label">City</label><input class="form-control" name="city" required></div></div>
+<div class="mb-3"><label class="form-label">About me</label><textarea class="form-control" name="bio" maxlength="500" rows="3"></textarea></div>
+<div class="mb-3"><label class="form-label">Interests (comma-separated)</label><input class="form-control" name="interests" maxlength="300" placeholder="music, travel, movies"></div>
+<div class="mb-3"><label class="form-label">Profile photo URL (optional)</label><input class="form-control" type="url" name="photo_url" placeholder="https://..."></div>
+<div class="mb-3"><label class="form-label">Password (minimum 8 characters)</label><input class="form-control" type="password" name="password" minlength="8" required></div>
+<button class="btn btn-primary w-100">Create account</button>
+</form></div>{% endblock %}
