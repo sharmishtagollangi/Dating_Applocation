@@ -1,0 +1,10 @@
+{% extends "base.html" %}{% block title %}HeartLink — Meet people{% endblock %}
+{% block content %}
+<section class="hero text-center p-5 rounded-4">
+  <div class="display-4 fw-bold">Make a real connection.</div>
+  <p class="lead mt-3">Meet people, find shared interests, and start meaningful conversations.</p>
+  <a class="btn btn-light btn-lg mt-3 me-2" href="{{ url_for('register') }}">Create account</a>
+  <a class="btn btn-outline-light btn-lg mt-3" href="{{ url_for('login') }}">Log in</a>
+  <p class="small mt-4 mb-0">Adults 18+ only. Be respectful and stay safe.</p>
+</section>
+{% endblock %}
