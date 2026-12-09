@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block title %}My profile{% endblock %}{% block content %}
+<div class="form-card mx-auto"><h2>Edit profile</h2><form method="post">
+<div class="mb-3"><label class="form-label">Name</label><input class="form-control" name="name" value="{{ current_user.name }}" maxlength="80" required></div>
+<div class="row"><div class="col mb-3"><label class="form-label">Age</label><input class="form-control" type="number" name="age" min="18" max="120" value="{{ current_user.age }}"></div><div class="col mb-3"><label class="form-label">City</label><input class="form-control" name="city" value="{{ current_user.city }}" required></div></div>
+<div class="mb-3"><label class="form-label">About me</label><textarea class="form-control" name="bio" maxlength="500" rows="3">{{ current_user.bio }}</textarea></div>
+<div class="mb-3"><label class="form-label">Interests</label><input class="form-control" name="interests" value="{{ current_user.interests }}" maxlength="300"></div>
+<div class="mb-3"><label class="form-label">Photo URL</label><input class="form-control" type="url" name="photo_url" value="{{ current_user.photo_url }}"></div>
+<button class="btn btn-primary w-100">Save changes</button></form></div>{% endblock %}
